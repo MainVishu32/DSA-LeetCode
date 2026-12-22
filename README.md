@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/MainVishu32/DSA-LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0078-subsets](https://github.com/MainVishu32/DSA-LeetCode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/MainVishu32/DSA-LeetCode/tree/master/0090-subsets-ii) |
+| [0169-majority-element](https://github.com/MainVishu32/DSA-LeetCode/tree/master/0169-majority-element) |
 ## Backtracking
 |  |
 | ------- |
@@ -45,8 +46,25 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/MainVishu32/DSA-LeetCode/tree/master/0073-set-matrix-zeroes) |
+| [0169-majority-element](https://github.com/MainVishu32/DSA-LeetCode/tree/master/0169-majority-element) |
 ## Matrix
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/MainVishu32/DSA-LeetCode/tree/master/0073-set-matrix-zeroes) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/MainVishu32/DSA-LeetCode/tree/master/0169-majority-element) |
+## Sorting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/MainVishu32/DSA-LeetCode/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/MainVishu32/DSA-LeetCode/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/MainVishu32/DSA-LeetCode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
