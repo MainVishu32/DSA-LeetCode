@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0039-combination-sum](https://github.com/MainVishu32/DSA-LeetCode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/MainVishu32/DSA-LeetCode/tree/master/0040-combination-sum-ii) |
+| [0053-maximum-subarray](https://github.com/MainVishu32/DSA-LeetCode/tree/master/0053-maximum-subarray) |
 | [0073-set-matrix-zeroes](https://github.com/MainVishu32/DSA-LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0078-subsets](https://github.com/MainVishu32/DSA-LeetCode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/MainVishu32/DSA-LeetCode/tree/master/0090-subsets-ii) |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/MainVishu32/DSA-LeetCode/tree/master/0053-maximum-subarray) |
 | [0131-palindrome-partitioning](https://github.com/MainVishu32/DSA-LeetCode/tree/master/0131-palindrome-partitioning) |
 ## Bit Manipulation
 |  |
@@ -54,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/MainVishu32/DSA-LeetCode/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/MainVishu32/DSA-LeetCode/tree/master/0169-majority-element) |
 ## Sorting
 |  |
