@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/MainVishu32/DSA-LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/MainVishu32/DSA-LeetCode/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/MainVishu32/DSA-LeetCode/tree/master/0078-subsets) |
+| [0088-merge-sorted-array](https://github.com/MainVishu32/DSA-LeetCode/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/MainVishu32/DSA-LeetCode/tree/master/0090-subsets-ii) |
 | [0169-majority-element](https://github.com/MainVishu32/DSA-LeetCode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/MainVishu32/DSA-LeetCode/tree/master/0229-majority-element-ii) |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/MainVishu32/DSA-LeetCode/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/MainVishu32/DSA-LeetCode/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/MainVishu32/DSA-LeetCode/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/MainVishu32/DSA-LeetCode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/MainVishu32/DSA-LeetCode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/MainVishu32/DSA-LeetCode/tree/master/0229-majority-element-ii) |
 ## Counting
@@ -89,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/MainVishu32/DSA-LeetCode/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/MainVishu32/DSA-LeetCode/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/MainVishu32/DSA-LeetCode/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/MainVishu32/DSA-LeetCode/tree/master/0088-merge-sorted-array) |
 ## Quicksort
 |  |
 | ------- |
